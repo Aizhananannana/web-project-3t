@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Larder — Recipe Finder</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Larder</h1>
+  <form id="searchForm" role="search">
+    <input id="q" type="search" placeholder="Search recipes, e.g. pasta" aria-label="Search recipes">
+    <button type="submit">Search</button>
+    <button type="button" id="randomBtn" class="ghost">Surprise me</button>
+  </form>
+</header>
+<nav class="filters" aria-label="Categories">
+  <div id="categories"></div>
+  <button id="favToggle" class="ghost" aria-pressed="false">Favorites (<span id="favCount">0</span>)</button>
+</nav>
+<main>
+  <p id="status" role="status"></p>
+  <section id="grid" class="grid"></section>
+</main>
+<dialog id="modal"><div id="modalBody"></div></dialog>
+<script src="qwer.js"></script>
+</body>
+</html>

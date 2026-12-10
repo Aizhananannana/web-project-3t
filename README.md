@@ -7,7 +7,6 @@
 
 Адаптивное веб-приложение для поиска кулинарных рецептов, написанное на чистом HTML, CSS и JavaScript (Vanilla JS) без использования сторонних фреймворков. В качестве источника данных используется открытый REST API [TheMealDB](https://www.themealdb.com/api.php).
 
-🔗 **Демо-версия:** [Открыть на GitHub Pages]([https://<ваш-логин>.github.io/recipe-app/](https://aizhananannana.github.io/web-project-3t/))  
 🎨 **Макет дизайна:** [Открыть в Figma](https://www.figma.com/design/s4NgYhyrrOnfRgn2JcIxO6/Untitled?node-id=0-1&t=i05ojL90TZnoWw7t-1))
 
 ---
